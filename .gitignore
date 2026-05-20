@@ -1,0 +1,5 @@
+*.pdf
+*.txt
+*.json
+gen_html.py
+.claude/
